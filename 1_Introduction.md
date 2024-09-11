@@ -49,9 +49,45 @@ You can add NatTable to your target platform via the p2 update sites listed on [
 For example, the following update sites are available.
 
 ```
-// Update site for the 2.3.0 release
-http://download.eclipse.org/nattable/releases/2.3.0/repository/
+// Update site for the 2.4.0 release
+http://download.eclipse.org/nattable/releases/2.4.0/repository/
 
-// Latest snapshop
+// Latest snapshot
 https://download.eclipse.org/nattable/snapshots/latest/repository/
 ```
+
+# Getting started
+
+To get started with using Nebula NatTable you can
+* Read this Wiki
+* Work through the [NatTable Getting Started Tutorial](http://www.vogella.com/tutorials/NatTable/article.html)
+* Explore the [NatTable Examples Application](http://eclipse.org/nattable/documentation.php?page=examples_application "NatTable Examples Application")
+
+### Tutorial
+
+To get started with NatTable it is recommended to read through the [NatTable Getting Started Tutorial](http://www.vogella.com/tutorials/NatTable/article.html). It explains the basic concepts, how to install NatTable to the IDE or how to add it to a Target Definition, and it contains some basic exercises.
+
+### NatTable Examples Application
+
+One of the best ways to get familiar with NatTable is to have a look at example code. There are several options to have a look at the NatTable Examples code:
+
+*   Checkout the sources from Git which is explained in our [Contribution Guide](https://github.com/eclipse-nattable/nattable/blob/master/CONTRIBUTING.md "Contribution Guide").
+*   Download the [NatTable Examples Application](http://eclipse.org/nattable/documentation.php?page=examples_application "NatTable Examples Application") open an example and inspect the _View Source_ link at the bottom of the page.
+
+The _NatTable Examples Application_ demonstrates almost every feature, also in various combinations and configurations. It shows all the available examples in a tree on the left opens the selected example on the right by double clicking the tree element.
+
+![NatTable Examples Application](images/nattable_examples_application.png)
+
+The tree currently contains three main sections:
+
+* _Tutorial Examples_  
+The examples that are referred to in tutorials, documentations and New & Noteworthy informations.
+
+* _Classic Examples_  
+The examples that exist for a long time.
+
+* _E4 Examples_  
+Examples to show the use of E4 mechanisms like CSS styling or the E4 selection mechanism.  
+
+    **_Note:_**  
+    The _E4 Examples_ are only available in the OS dependent Eclipse variants of the NatTable Examples Application. They are not available in the SWT variant.
