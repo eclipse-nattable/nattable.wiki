@@ -27,8 +27,8 @@ For every NatTable instance the configuration information is held in the followi
 
 Every layer has configuration information associated with it. This is in the form of `IConfiguration` objects. When the NatTable starts up every layer is given the opportunity to configure itself and make entries in the `IConfigRegistry` and the `IUiBindingRegistry`. Mainly the following aspects are affected by configuration:
 
-*   [Styling](5_Styling.md "Styling")
-*   [Editing](6_Editing.md "Editing")
+*   [Styling](05_Styling.md "Styling")
+*   [Editing](06_Editing.md "Editing")
 *   UI Bindings
 
 ![Simplified NatTable configuration UML](images/NatTable_Configuration_UML_simplified.png)

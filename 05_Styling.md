@@ -128,7 +128,7 @@ The diagram below illustrates the various parts of the cell these painters paint
 
 ## Conditional styling
 
-NatTable supports conditional configurations by using [cell labels](4_Configuration.md#cell-labels "Cell labels"). This way it is also possible to add conditional styling. To use conditional styling the first step is to register a label to a cell. 
+NatTable supports conditional configurations by using [cell labels](04_Configuration.md#cell-labels "Cell labels"). This way it is also possible to add conditional styling. To use conditional styling the first step is to register a label to a cell. 
 
 The following snippet from the `CellConfigurationExample` shows how to register labels to certain conditions like a special value, column or row index.
 
