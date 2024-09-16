@@ -37,13 +37,11 @@ The above simplified UML diagram shows the relationship regarding configuration 
 
 ## Actions/Commands/Events
 
-For handling user interaction with the NatTable, actions of type `IKeyAction`, `IMouseAction` or `IDragMode` can be registered on UI interactions (see [here](/nattable/documentation.php?page=binding "UI Bindings")). Normally these actions will then fire a command on the NatTable to invoke some behaviour. Commands are passed down the layer stack until a layer handles the command and stops further propagation. A layer can handle a command by special handling within the layer itself or on registering the corresponding command handler to the layer. Executing actions on the NatTable programmatically is also achieved by firing commands on the NatTable.
+For handling user interaction with the NatTable, actions of type `IKeyAction`, `IMouseAction` or `IDragMode` can be registered on UI interactions. Normally these actions will then fire a command on the NatTable to invoke some behaviour. Commands are passed down the layer stack until a layer handles the command and stops further propagation. A layer can handle a command by special handling within the layer itself or on registering the corresponding command handler to the layer. Executing actions on the NatTable programmatically is also achieved by firing commands on the NatTable.
 
 After a command is executed, normally the state and therefore the UI needs to refreshed or at least the layers need to be informed about the changed state. For this an event mechanism is used within the NatTable. Typically once a command is handled by a layer, the layer will fire an event to indicate that a change has occurred. Anyone can register themselves as a listener to layer events by implementing the ILayerListener interface.
 
 Note that commands travel down the layer stack and normally will be consumed on handling, while events travel up the layer stack informing every listener whether handled or not.
-
-For further information have a look [here](/nattable/documentation.php?page=commands "Custom commands").
 
  ![NatTable Commands/Events](images/NatTable_Commands_Events.png)
  ![NatTable system diagram](images/NatTableSystemDiagram.png)

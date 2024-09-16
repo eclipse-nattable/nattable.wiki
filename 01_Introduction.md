@@ -45,7 +45,7 @@ It adds support for advanced export features.
 
 # Available update sites
 
-You can add NatTable to your target platform via the p2 update sites listed on [Nebula NatTable download page](http://eclipse.org/nattable/download.php).
+You can add NatTable to your target platform via the p2 update sites listed on [Nebula NatTable download page](https://eclipse.dev/nattable/download/).
 For example, the following update sites are available.
 
 ```
@@ -61,7 +61,7 @@ https://download.eclipse.org/nattable/snapshots/latest/repository/
 To get started with using Nebula NatTable you can
 * Read this Wiki
 * Work through the [NatTable Getting Started Tutorial](http://www.vogella.com/tutorials/NatTable/article.html)
-* Explore the [NatTable Examples Application](http://eclipse.org/nattable/documentation.php?page=examples_application "NatTable Examples Application")
+* Explore the [NatTable Examples Application](https://eclipse.dev/nattable/examples/ "NatTable Examples Application")
 
 ### Tutorial
 
@@ -72,7 +72,7 @@ To get started with NatTable it is recommended to read through the [NatTable Get
 One of the best ways to get familiar with NatTable is to have a look at example code. There are several options to have a look at the NatTable Examples code:
 
 *   Checkout the sources from Git which is explained in our [Contribution Guide](https://github.com/eclipse-nattable/nattable/blob/master/CONTRIBUTING.md "Contribution Guide").
-*   Download the [NatTable Examples Application](http://eclipse.org/nattable/documentation.php?page=examples_application "NatTable Examples Application") open an example and inspect the _View Source_ link at the bottom of the page.
+*   Download the [NatTable Examples Application](https://eclipse.dev/nattable/examples/ "NatTable Examples Application") open an example and inspect the _View Source_ link at the bottom of the page.
 
 The _NatTable Examples Application_ demonstrates almost every feature, also in various combinations and configurations. It shows all the available examples in a tree on the left opens the selected example on the right by double clicking the tree element.
 
