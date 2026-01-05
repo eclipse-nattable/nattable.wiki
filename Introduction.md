@@ -49,8 +49,8 @@ You can add NatTable to your target platform via the p2 update sites listed on [
 For example, the following update sites are available.
 
 ```
-// Update site for the 2.4.0 release
-http://download.eclipse.org/nattable/releases/2.4.0/repository/
+// Update site for the 2.6.0 release
+http://download.eclipse.org/nattable/releases/2.6.0/repository/
 
 // Latest snapshot
 https://download.eclipse.org/nattable/snapshots/latest/repository/
