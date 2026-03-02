@@ -10,7 +10,8 @@ We also sometimes think of **Nat** as an acronym for **Not A Table** given that 
 
 ### How much data can you put behind it?
 
-As much as you want, pretty much. The only practical limit right now is that the number of columns, rows, width and height of your table must be able to be represented as 32-bit integers. We test against virtual data sets of 1 million columns by 1 million rows.
+As much as you want, pretty much. 
+The only practical limit right now is that the number of columns and rows, as well as the width and height of your table in pixels, must be able to be represented as 32-bit integers. We test against virtual data sets of 1 million columns by 1 million rows.
 
 ## How To...
 
