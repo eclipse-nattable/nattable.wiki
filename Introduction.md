@@ -1,6 +1,6 @@
-# What is NatTable?
+# What is Eclipse NatTable&trade;?
 
-_NatTable_ is a framework to create table, grid and tree controls.
+_Eclipse NatTable&trade;_ is a framework to create table, grid and tree controls.
 I can handle very large data sets and supports sorting, filtering, grouping and fixed/frozen columns and rows and other advanced features.
 NatTable is also fully stylable.
 
@@ -45,7 +45,7 @@ It adds support for advanced export features.
 
 # Available update sites
 
-You can add NatTable to your target platform via the p2 update sites listed on [Nebula NatTable download page](https://eclipse.dev/nattable/download/).
+You can add NatTable to your target platform via the p2 update sites listed on [Eclipse NatTable&trade; download page](https://eclipse.dev/nattable/download/).
 For example, the following update sites are available.
 
 ```
@@ -58,7 +58,7 @@ https://download.eclipse.org/nattable/snapshots/latest/repository/
 
 # Getting started
 
-To get started with using Nebula NatTable you can
+To get started with using Eclipse NatTable&trade; you can
 * Read this Wiki
 * Work through the [NatTable Getting Started Tutorial](http://www.vogella.com/tutorials/NatTable/article.html)
 * Explore the [NatTable Examples Application](https://eclipse.dev/nattable/examples/ "NatTable Examples Application")

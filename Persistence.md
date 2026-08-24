@@ -40,7 +40,7 @@ If you like to add your own states by implementing the `IPersistable` interface,
 
 ## View configuration management
 
-Since Nebula NatTable 1.0.0 there is a convenience dialog for managing multiple state sets. In this context, state sets are called view configurations, which is a more user friendly notation, rather than the more technical state set. This dialog mainly supports creating and loading view configurations and can be added to a NatTable by adding the appropriate menu item and command handler to a menu. The following code will add the menu item to the column header menu and the command handler for opening the dialog to the grid layer of the NatTable instance.
+Since Eclipse NatTable&trade; 1.0.0 there is a convenience dialog for managing multiple state sets. In this context, state sets are called view configurations, which is a more user friendly notation, rather than the more technical state set. This dialog mainly supports creating and loading view configurations and can be added to a NatTable by adding the appropriate menu item and command handler to a menu. The following code will add the menu item to the column header menu and the command handler for opening the dialog to the grid layer of the NatTable instance.
 
 ```java
 //add the necessary action to the column header menu of the default HeaderMenuConfiguration

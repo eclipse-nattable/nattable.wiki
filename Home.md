@@ -1,6 +1,6 @@
-# Welcome to the Nebula NatTable Wiki!
+# Welcome to the Eclipse NatTable&trade; Wiki!
 
-In this Wiki you find several information about the Nebula NatTable usage.
+In this Wiki you find several information about the Eclipse NatTable&trade; usage.
 
 1. [[Introduction|Introduction]]
 2. [[Eclipse Collections|EclipseCollections]]
